@@ -1,7 +1,6 @@
 <svg width="960" height="300" viewBox="0 0 960 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">NullaryLab</title>
   <desc id="desc">NullaryLab logo with name</desc>
-  <rect width="960" height="300" rx="24" fill="#FFFFFF"/>
   <g transform="translate(30 0) scale(0.625)">
     <polygon points="150,340 210,340 290,140 230,140" fill="#64748B"/>
     <polygon points="195,340 255,340 335,140 275,140" fill="#94A3B8"/>
