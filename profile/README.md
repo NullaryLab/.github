@@ -1,7 +1,7 @@
 # NullaryLab
 
 <p align="center">
-  <img src="../assets/nullarylab-logo-01.svg" alt="NullaryLab Logo" />
+  <img src="../assets/nullarylab-logo-0.svg" alt="NullaryLab Logo" />
 </p>
 
 <p align="center">
